@@ -3,6 +3,7 @@ import os
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 from supabase import create_client
+from gigachat import GigaChat
  
 app = Flask(__name__)
 CORS(app)  # разрешаем запросы с другого домена (GitHub Pages)
